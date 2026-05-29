@@ -1,0 +1,512 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|c:\\users\\lenovo\\documents\\zalo received files\\webquanao\\webquanao\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\controllers\\shoppingcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\controllers\\shoppingcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\controllers\\loginusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\controllers\\loginusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\product\\index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\product\\index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\product\\selectcate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\product\\selectcate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\shoppingcart\\showcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\shoppingcart\\showcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\loginuser\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\loginuser\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\scripts\\scrips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\scripts\\scrips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\shoppingcart\\emptycart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\shoppingcart\\emptycart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\shoppingcart\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\shoppingcart\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\shoppingcart\\danhsachdh.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\shoppingcart\\danhsachdh.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\models\\adminuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\models\\adminuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\shoppingcart\\bagcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\shoppingcart\\bagcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\models\\models.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\models\\models.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\webquanao\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B04B0377-FC08-4874-82B8-FFECA6F82112}|WebQuanAo\\WebQuanAo.csproj|solutionrelative:webquanao\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 206,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAABkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShoppingCartController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Controllers\\ShoppingCartController.cs",
+              "RelativeDocumentMoniker": "WebQuanAo\\Controllers\\ShoppingCartController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Controllers\\ShoppingCartController.cs",
+              "RelativeToolTip": "WebQuanAo\\Controllers\\ShoppingCartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T06:11:27.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebQuanAo\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebQuanAo\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T06:11:27.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginUserController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Controllers\\LoginUserController.cs",
+              "RelativeDocumentMoniker": "WebQuanAo\\Controllers\\LoginUserController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Controllers\\LoginUserController.cs",
+              "RelativeToolTip": "WebQuanAo\\Controllers\\LoginUserController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T06:11:27.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebQuanAo\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebQuanAo\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T06:11:27.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "WebQuanAo\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Models\\Cart.cs",
+              "RelativeToolTip": "WebQuanAo\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T06:11:27.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "WebQuanAo\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "WebQuanAo\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T06:11:27.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index2.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Index2.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\Product\\Index2.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Index2.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\Product\\Index2.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAACSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SelectCate.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\SelectCate.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\Product\\SelectCate.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\SelectCate.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\Product\\SelectCate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ShowCart.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\ShoppingCart\\ShowCart.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\ShoppingCart\\ShowCart.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\ShoppingCart\\ShowCart.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\ShoppingCart\\ShowCart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "WebQuanAo\\Models\\Products.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Models\\Products.cs",
+              "RelativeToolTip": "WebQuanAo\\Models\\Products.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwCYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T06:11:27.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAoAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dangky.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\LoginUser\\Dangky.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\LoginUser\\Dangky.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\LoginUser\\Dangky.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\LoginUser\\Dangky.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswDUAAACkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DanhsachDH.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\ShoppingCart\\DanhsachDH.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\ShoppingCart\\DanhsachDH.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\ShoppingCart\\DanhsachDH.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\ShoppingCart\\DanhsachDH.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "scrips.js",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Scripts\\scrips.js",
+              "RelativeDocumentMoniker": "WebQuanAo\\Scripts\\scrips.js",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Scripts\\scrips.js",
+              "RelativeToolTip": "WebQuanAo\\Scripts\\scrips.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-07-15T06:11:27.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmptyCart.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\ShoppingCart\\EmptyCart.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\ShoppingCart\\EmptyCart.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\ShoppingCart\\EmptyCart.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\ShoppingCart\\EmptyCart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AdminUser.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Models\\AdminUser.cs",
+              "RelativeDocumentMoniker": "WebQuanAo\\Models\\AdminUser.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Models\\AdminUser.cs",
+              "RelativeToolTip": "WebQuanAo\\Models\\AdminUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T06:11:27.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "chitiet.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\ShoppingCart\\chitiet.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\ShoppingCart\\chitiet.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\ShoppingCart\\chitiet.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\ShoppingCart\\chitiet.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BagCart.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\ShoppingCart\\BagCart.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\ShoppingCart\\BagCart.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\ShoppingCart\\BagCart.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\ShoppingCart\\BagCart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "WebQuanAo\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Models\\Category.cs",
+              "RelativeToolTip": "WebQuanAo\\Models\\Category.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T06:11:27.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Models.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Models\\Models.edmx",
+              "RelativeDocumentMoniker": "WebQuanAo\\Models\\Models.edmx",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Models\\Models.edmx [Diagram1]",
+              "RelativeToolTip": "WebQuanAo\\Models\\Models.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2024-07-15T06:11:27.16Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebQuanAo\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Zalo Received Files\\WebQuanAo\\WebQuanAo\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "WebQuanAo\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-15T06:11:27.16Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

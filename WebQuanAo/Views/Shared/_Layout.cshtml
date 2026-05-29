@@ -1,0 +1,192 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - My ASP.NET Application</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <script src="~/Scripts/scrips.js"></script>
+    <link href="~/Content/StyleSheet1.css" rel="stylesheet" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-dark">
+        <div class="container">
+            @Html.ActionLink("Cemmery", "Index", "Product", new { area = "" }, new { @class = "navbar-brand" })
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" title="Toggle navigation" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
+                <ul class="navbar-nav flex-grow-1">
+                </ul>
+                <ul class="nav navbar-nav" style="margin-top:-6px;">
+                    <li><span style="margin:0px;"><a style="text-decoration: none;" href="@Url.Action("ShowCart","ShoppingCart")"><img src="~/Content/images/user.jpg" style="height: 30px; width: 30px; margin-top: 10px; border-radius: 50%;" />@Html.Action("BagCart", "ShoppingCart")</a></span></li>
+                    @if (Session["ID"] == "admin")
+                    {
+                        <li style=" margin-top: 10px; "><a style="padding: 0px 20px; color: white; text-decoration: none;" href="@Url.Action("DanhsachDH","ShoppingCart")">Lịch Sử Đặt Hàng</a></li>
+                        <li style=" margin-top: 10px; "><a style="padding: 0px 20px; color: white; text-decoration: none;" href="@Url.Action("Index2","Product")">Chỉnh sửa Sản Phẩm</a></li>
+                        <li style=" margin-top: 10px; "><a style="padding: 0px 20px; color: white; text-decoration: none;" href="@Url.Action("Index","Categories")">CHỉnh Sửa Danh Sách</a></li>
+                        <li style=" margin-top: 10px; "><a style="padding: 0px 20px; color: white; text-decoration: none;" href="@Url.Action("Create","Product")">Thêm Sản Phẩm</a></li>
+
+                    }
+                    <li style="margin-top: 10px;"><a style="padding: 0px 20px; color: white; text-decoration: none;" href="@Url.Action("Dangky","LoginUser")">Đăng Ký</a></li>
+                    <li style=" margin-top: 10px; "><a style="padding: 0px 20px; color: white; text-decoration: none;" href="@Url.Action("Index","LoginUser")">Đăng Nhập</a></li>
+                    <li style=" margin-top: 10px; "><a style="padding: 0px 20px; color: white; text-decoration: none;" href="@Url.Action("Dangxuat","LoginUser")">Đăng Xuất</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container body-content">
+        @RenderBody()
+        <footer>
+        </footer>
+    </div>
+    <div>
+            <footer class="footer   ">
+
+                <div class="top-footer">
+                    <div class="container-fluid">
+                        <div class="row">
+
+                            <div class="col-xs-12 col-sm-12 col-md-8">
+                                <div class="area_newsletter">
+                                    <div class="title_newsletter">
+                                        <h4>Đăng kí nhận tin</h4>
+
+                                        <div class="form_newsletter">
+                                            <form accept-charset='UTF-8' action='/account/contact' class='contact-form' method='post'>
+                                                <input name='form_type' type='hidden' value='customer'>
+                                                <input name='utf8' type='hidden' value='✓'>
+
+                                                <div class="input-group">
+                                                    <input type="hidden" id="newsletter-tags" name="contact[tags]" value="khách hàng tiềm năng, bản tin" />
+                                                    <input required type="email" id="newsletter-email" value="" placeholder="Nhập email của bạn" name="contact[email]" aria-label="Email Address">
+                                                    <button type="submit" class="button dark">Đăng kí</button>
+                                                </div>
+                                                
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+
+
+                                                <div class="col-xs-12 col-sm-12 col-md-4">
+                                                    <div class="area_phone_contact">
+                                                        <p class="number_phone">
+                                                            <i class="fa fa-phone "></i>
+                                                            <span>Hỗ trợ / Mua hàng:</span>
+                                                            <a href="tel:0908121839">
+                                                                0908121839
+                                                            </a>
+                                                        </p>
+                                                    </div>
+                                                </div>
+
+                            </div>
+                    </div>
+                </div>
+
+                <div class="title-expand visible-xs text-center">
+                    <a class="btn-fter" data-toggle="collapse" href="#fter-content" role="button" aria-expanded="true" aria-controls="fter-content">
+                        Thông tin khác<span class="fa fa-angle-down"> </span>
+                    </a>
+                </div>
+                <div class="main-footer collapse" id="fter-content">
+                    <div class="container-fluid">
+                        <div class="row">
+
+                            <div class="col-xs-12 col-sm-6 col-md-4 col-lg">
+                                <div class="footer-col footer-content1">
+                                    <h4 class="footer-title">
+                                        Giới thiệu
+                                    </h4>
+                                    <div class="footer-content">
+
+                                        <p>Cemmery thương hiệu đặt chất lượng lên hàng đầu</p>
+
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-xs-12 col-sm-6 col-md-2 col-lg">
+                                <div class="footer-col footer-block">
+                                    <h4 class="footer-title">
+                                        Liên kết
+                                    </h4>
+                                    <div class="footer-content toggle-footer">
+                                        <ul>
+
+                                            <li class="item">
+                                                <a href="/search" title="Tìm kiếm">Tìm kiếm</a>
+                                            </li>
+
+                                            <li class="item">
+                                                <a href="/pages/about-us" title="Giới thiệu">Giới thiệu</a>
+                                            </li>
+
+                                            <li class="item">
+                                                <a href="/pages/chinh-sach-doi-tra" title="Chính sách đổi trả">Chính sách đổi trả</a>
+                                            </li>
+
+                                            <li class="item">
+                                                <a href="/pages/chinh-sach-bao-mat" title="Chính sách bảo mật">Chính sách bảo mật</a>
+                                            </li>
+
+                                            <li class="item">
+                                                <a href="/pages/dieu-khoan-dich-vu" title="Điều khoản dịch vụ">Điều khoản dịch vụ</a>
+                                            </li>
+
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xs-12 col-sm-6 col-md-3 col-lg">
+                                <div class="footer-col">
+                                    <h4 class="footer-title">
+                                        Fanpage
+                                    </h4>
+                                    <div class="footer-content footer-contact">
+                                        <!-- Facebook widget -->
+                                        <div class="footer-static-content">
+                                            <div class="fb-page" data-href="https://www.facebook.com/cemmery.official" data-height="300" data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true" data-show-posts="false">	</div>
+                                        </div>
+                                        <div style="clear:both;"></div>
+
+                                        <!-- #Facebook widget -->
+                                        <script>
+                                            (function (d, s, id) {
+                                                var js, fjs = d.getElementsByTagName(s)[0];
+                                                if (d.getElementById(id)) return;
+                                                js = d.createElement(s); js.id = id;
+                                                js.src = "//connect.facebook.net/en_US/sdk/xfbml.customerchat.js#xfbml=1&appId=263266547210244&version=v2.0";
+                                                fjs.parentNode.insertBefore(js, fjs);
+                                            }(document, 'script', 'facebook-jssdk'));
+                                        </script>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="bottom-footer text-center">
+                    <div class="container-fluid">
+                        <p>Copyright © 2023 <a href="https://cemmery.com"> CEMMERY</a>. <a target="_blank" href="https://www.haravan.com" rel="noreferrer">Powered by Haravan</a></p>
+                    </div>
+                </div>
+                </div>
+            
+        </footer>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

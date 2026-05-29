@@ -1,0 +1,67 @@
+﻿@model IEnumerable<WebQuanAo.Models.Products>
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div><img src="~/Content/images/heder.jpg" style="width: 1275px;" /></div>
+@using (Html.BeginForm("Index", "Product", FormMethod.Get))
+{
+    <tr>
+        <div style="display: flex; margin-left: 400px; padding: 30px 0px; ">
+            <input name="name" type="text" value="" style="border: 0px; border-bottom: 0.5px solid#00000030; margin-left: 20px; width: 500px; ">
+        <td><input type="submit" value="Tìm Kiếm" style=" padding: 5px 30px; border-radius: 10px; border: 1px; background-color: #ff255b;" /></td>
+        </div>
+    </tr>
+
+    <table class="table">
+        <h2 style="padding: 50px 0px;text-align:center;">Best Seller</h2>
+        <div class="container">
+            <div class="row">
+                @foreach (var pro in Model)
+                {
+                    <div class="col-sm-12 col-sm-6 col-md-4 col-lg-3" style="width: 200px; margin-bottom: 30px; padding: 0px; margin-right: 50px; padding-bottom: 10px; border-radius: 20px; box-shadow: 0 1px 2px 0 rgba(60,64,67,.1), 0 2px 6px 2px rgba(60,64,67,.15); ">
+                        <div class="card-pro">
+                            <a href="@Url.Action("Details","Product" ,new {id = pro.ProductID})"><img src="@Url.Content(pro.ImagePro)" height="150" width="150" style="border-radius: 16px; width: 200px;" /></a>
+                            <p style="padding: 5px 20px">@Html.DisplayFor(model => pro.NamePro)</p>
+                            <p class="price" style="padding: 5px 20px; color: red; font-weight: 700;">@Html.DisplayFor(model => pro.Price) </p>
+                            <a style="padding: 5px 20px; text-decoration: none; color: red; " href="@Url.Action("AddToCart","ShoppingCart", new {id = pro.ProductID})">Buy</a>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </table>
+
+}
+<div style="display: flex; flex-direction: column;">
+    <div style="display: flex; justify-content: space-between; padding: 20px 0px; ">
+        <div><img src="~/Content/images/22.jpg" style="width:230px" /></div>
+        <div><img src="~/Content/images/23.jpg" style="width :230px " /></div>
+        <div><img src="~/Content/images/24.jpg" style="width:230px" /></div>
+        <div><img src="~/Content/images/28.jpg" style="width:230px " /></div>
+        <div><img src="~/Content/images/27.jpg" style=" width:230px" /></div>
+        <div><img src="~/Content/images/qc1.jpg" style="width:230px " /></div>
+    </div>
+</div>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        var priceElements = document.querySelectorAll(".price");
+
+        priceElements.forEach(function (element) {
+            var priceValue = element.textContent;
+            var formattedPrice = formatPrice(priceValue);
+            element.textContent = formattedPrice;
+        });
+
+        function formatPrice(price) {
+            // Chuyển đổi thành số nguyên
+            var integerPart = parseInt(price);
+            // Thêm dấu phẩy ngăn cách hàng ngàn
+            var formattedPrice = integerPart.toLocaleString("vi-VN");
+            // Thêm đơn vị tiền tệ
+            formattedPrice += " đ";
+            return formattedPrice;
+        }
+    });
+</script>

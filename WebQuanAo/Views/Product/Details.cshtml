@@ -1,0 +1,66 @@
+﻿@model WebQuanAo.Models.Products
+
+@{
+    ViewBag.Title = "Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Chi Tiết Sản Phẩm</h2>
+
+<div>
+    <hr />
+    <div class="dl-horizontal">
+        <div >
+            @Html.DisplayNameFor(model => model.NamePro)
+        </div>
+
+        <div>
+            @Html.DisplayFor(model => model.NamePro)
+        </div>
+
+        <div>
+            @Html.DisplayNameFor(model => model.DecriptionPro)
+        </div>
+
+        <div>
+            @Html.DisplayFor(model => model.DecriptionPro)
+        </div>
+
+        <div>
+            @Html.DisplayNameFor(model => model.Price)
+        </div>
+
+        <div>
+            @Html.DisplayFor(model => model.Price)
+        </div>
+
+        <div>
+            @Html.DisplayNameFor(model => model.ImagePro)
+        </div>
+
+        <div>
+            <img src="@Url.Content(Model.ImagePro)" height="150" width="150" style="border-radius: 16px; width: 200px;" />
+        </div>
+
+        <div>
+            @Html.DisplayNameFor(model => model.color)
+        </div>
+
+        <div>
+            @Html.DisplayFor(model => model.color)
+        </div>
+
+        <div>
+            @Html.DisplayNameFor(model => model.size)
+        </div>
+
+        <div>
+            @Html.DisplayFor(model => model.size)
+        </div>
+
+    </div>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { /* id = Model.PrimaryKey */ }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
